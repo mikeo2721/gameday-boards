@@ -150,8 +150,8 @@
   },
   "84": {
    "source": "Big Ten",
-   "report_type": "Update 2",
-   "published": "2026-11-27 19:00:00",
+   "report_type": "Game Day",
+   "published": "2026-11-28 16:00:00",
    "tz": "CT",
    "game_date": "2026-11-28",
    "game_time": "18:00:00",
@@ -175,7 +175,7 @@
      "pos": "RB",
      "jersey": "28",
      "name": "Khobie Martin",
-     "status": "Questionable"
+     "status": "Out"
     },
     {
      "pos": "LS",
@@ -200,18 +200,6 @@
      "jersey": "56",
      "name": "Joe Brunner",
      "status": "Out"
-    },
-    {
-     "pos": "OL",
-     "jersey": "70",
-     "name": "Austin Leibfried",
-     "status": "Probable"
-    },
-    {
-     "pos": "OL",
-     "jersey": "72",
-     "name": "Adedamola Ajani",
-     "status": "Probable"
     },
     {
      "pos": "OL",
@@ -1050,5 +1038,5 @@
   }
  },
  "errors": [],
- "updated": "2026-11-28T19:27+00:00"
+ "updated": "2026-11-28T22:27+00:00"
 }
