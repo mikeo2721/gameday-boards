@@ -211,8 +211,8 @@
   },
   "333": {
    "source": "SEC",
-   "report_type": "Update 2",
-   "published": "2026-11-27 19:10:00",
+   "report_type": "Game Day",
+   "published": "2026-11-28 17:00:00",
    "tz": "CT",
    "game_date": "2026-11-28",
    "game_time": "18:30:00",
@@ -225,18 +225,6 @@
      "jersey": "0",
      "name": "AK Dear",
      "status": "Exempt"
-    },
-    {
-     "pos": "DL",
-     "jersey": "1",
-     "name": "Devan Thompkins",
-     "status": "Probable"
-    },
-    {
-     "pos": "LB",
-     "jersey": "7",
-     "name": "Caleb Woodson",
-     "status": "Probable"
     },
     {
      "pos": "DB",
@@ -1038,5 +1026,5 @@
   }
  },
  "errors": [],
- "updated": "2026-11-28T22:27+00:00"
+ "updated": "2026-11-28T23:27+00:00"
 }
