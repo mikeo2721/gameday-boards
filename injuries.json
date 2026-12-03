@@ -455,8 +455,8 @@
   "145": null,
   "2641": {
    "source": "Big 12",
-   "report_type": "Initial",
-   "published": "2026-12-01 21:00:00",
+   "report_type": "Update 1",
+   "published": "2026-12-02 21:00:00",
    "tz": "CT",
    "game_date": "2026-12-04",
    "game_time": "19:00:00",
@@ -468,13 +468,13 @@
      "pos": "RB",
      "jersey": "0",
      "name": "Quinten Joyner",
-     "status": "Questionable"
+     "status": "Probable"
     },
     {
      "pos": "S",
      "jersey": "3",
      "name": "Peyton Morgan",
-     "status": "Questionable"
+     "status": "Probable"
     },
     {
      "pos": "WR",
@@ -489,12 +489,6 @@
      "status": "Exempt"
     },
     {
-     "pos": "LB",
-     "jersey": "15",
-     "name": "Austin Romaine",
-     "status": "Probable"
-    },
-    {
      "pos": "S",
      "jersey": "21",
      "name": "Miquel Dingle Jr.",
@@ -504,7 +498,7 @@
      "pos": "S",
      "jersey": "22",
      "name": "Marcus Ramon-Edwards",
-     "status": "Questionable"
+     "status": "Probable"
     },
     {
      "pos": "S",
@@ -538,12 +532,6 @@
     },
     {
      "pos": "OL",
-     "jersey": "52",
-     "name": "Cash Cleveland",
-     "status": "Probable"
-    },
-    {
-     "pos": "OL",
      "jersey": "53",
      "name": "Holton Hendrix",
      "status": "Exempt"
@@ -553,16 +541,10 @@
      "jersey": "57",
      "name": "Hunter Zambrano",
      "status": "Exempt"
-    },
-    {
-     "pos": "OL",
-     "jersey": "61",
-     "name": "Connor Carty",
-     "status": "Probable"
     }
    ]
   }
  },
  "errors": [],
- "updated": "2026-12-03T02:40+00:00"
+ "updated": "2026-12-03T04:35+00:00"
 }
