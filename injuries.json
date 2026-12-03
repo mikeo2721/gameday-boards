@@ -2,15 +2,100 @@
  "teams": {
   "61": {
    "source": "SEC",
-   "report_type": "Report Pending",
+   "report_type": "Initial",
    "published": "2026-12-02 19:10:00",
    "tz": "CT",
    "game_date": "2026-12-05",
    "game_time": "15:00:00",
    "location": "Atlanta, GA",
    "opponent": "Texas",
-   "roster_size": 0,
-   "players": []
+   "roster_size": 128,
+   "players": [
+    {
+     "pos": "RB",
+     "jersey": "3",
+     "name": "Nate Frazier",
+     "status": "Questionable"
+    },
+    {
+     "pos": "WR",
+     "jersey": "8",
+     "name": "Landon Roldan",
+     "status": "Questionable"
+    },
+    {
+     "pos": "ILB",
+     "jersey": "13",
+     "name": "AJ Kruah",
+     "status": "Out"
+    },
+    {
+     "pos": "OLB",
+     "jersey": "17",
+     "name": "Amaris Williams",
+     "status": "Out"
+    },
+    {
+     "pos": "QB",
+     "jersey": "25",
+     "name": "Jake Bobo",
+     "status": "Exempt"
+    },
+    {
+     "pos": "DB",
+     "jersey": "31",
+     "name": "Kyron Jones",
+     "status": "Out"
+    },
+    {
+     "pos": "WR",
+     "jersey": "36",
+     "name": "Jackson St. Clair",
+     "status": "Exempt"
+    },
+    {
+     "pos": "WR",
+     "jersey": "37",
+     "name": "Benjamin McElreath",
+     "status": "Exempt"
+    },
+    {
+     "pos": "TE",
+     "jersey": "41",
+     "name": "David Lalaian",
+     "status": "Exempt"
+    },
+    {
+     "pos": "WR",
+     "jersey": "46",
+     "name": "Danny Curran",
+     "status": "Exempt"
+    },
+    {
+     "pos": "LS",
+     "jersey": "50",
+     "name": "Colton Dermer",
+     "status": "Available"
+    },
+    {
+     "pos": "LS",
+     "jersey": "51",
+     "name": "Will Snellings",
+     "status": "Available"
+    },
+    {
+     "pos": "OL",
+     "jersey": "74",
+     "name": "Drew Bobo",
+     "status": "Questionable"
+    },
+    {
+     "pos": "K",
+     "jersey": "98",
+     "name": "Connor Ferguson",
+     "status": "Exempt"
+    }
+   ]
   },
   "87": null,
   "2390": {
@@ -139,15 +224,232 @@
   "333": null,
   "251": {
    "source": "SEC",
-   "report_type": "Report Pending",
+   "report_type": "Initial",
    "published": "2026-12-02 19:10:00",
    "tz": "CT",
    "game_date": "2026-12-05",
    "game_time": "15:00:00",
    "location": "Atlanta, GA",
    "opponent": "Georgia",
-   "roster_size": 0,
-   "players": []
+   "roster_size": 111,
+   "players": [
+    {
+     "pos": "EDG",
+     "jersey": "1",
+     "name": "Colin Simmons",
+     "status": "Questionable"
+    },
+    {
+     "pos": "RB",
+     "jersey": "2",
+     "name": "Hollywood Smothers",
+     "status": "Out"
+    },
+    {
+     "pos": "DB",
+     "jersey": "6",
+     "name": "Kobe Black",
+     "status": "Out"
+    },
+    {
+     "pos": "EDG",
+     "jersey": "19",
+     "name": "Zina Umeozulu",
+     "status": "Questionable"
+    },
+    {
+     "pos": "DB",
+     "jersey": "21",
+     "name": "Hayward Howard Jr.",
+     "status": "Exempt"
+    },
+    {
+     "pos": "QB",
+     "jersey": "25",
+     "name": "Luke Dunham",
+     "status": "Exempt"
+    },
+    {
+     "pos": "RB",
+     "jersey": "28",
+     "name": "Jett Walker",
+     "status": "Exempt"
+    },
+    {
+     "pos": "DB",
+     "jersey": "31",
+     "name": "Yaheim Riley",
+     "status": "Exempt"
+    },
+    {
+     "pos": "RB",
+     "jersey": "33",
+     "name": "Carson Berger",
+     "status": "Exempt"
+    },
+    {
+     "pos": "DB",
+     "jersey": "35",
+     "name": "McCoy Bruce",
+     "status": "Exempt"
+    },
+    {
+     "pos": "DB",
+     "jersey": "36",
+     "name": "Nick Hudson",
+     "status": "Exempt"
+    },
+    {
+     "pos": "WR",
+     "jersey": "39",
+     "name": "Evan Enderlin",
+     "status": "Exempt"
+    },
+    {
+     "pos": "DB",
+     "jersey": "41",
+     "name": "Ziky Umeozulu",
+     "status": "Exempt"
+    },
+    {
+     "pos": "DS",
+     "jersey": "42",
+     "name": "Trott O'Neal",
+     "status": "Available"
+    },
+    {
+     "pos": "LB",
+     "jersey": "43",
+     "name": "Eric Garza",
+     "status": "Exempt"
+    },
+    {
+     "pos": "LB",
+     "jersey": "44",
+     "name": "Markus Boswell",
+     "status": "Exempt"
+    },
+    {
+     "pos": "K",
+     "jersey": "46",
+     "name": "Spencer Barnett",
+     "status": "Exempt"
+    },
+    {
+     "pos": "DS",
+     "jersey": "47",
+     "name": "Trey Dubuc",
+     "status": "Available"
+    },
+    {
+     "pos": "TE",
+     "jersey": "48",
+     "name": "Bryce Chambers",
+     "status": "Exempt"
+    },
+    {
+     "pos": "DB",
+     "jersey": "48",
+     "name": "Jackson Duffey",
+     "status": "Exempt"
+    },
+    {
+     "pos": "DL",
+     "jersey": "53",
+     "name": "Isaiah Coleman",
+     "status": "Exempt"
+    },
+    {
+     "pos": "DL",
+     "jersey": "55",
+     "name": "Elijah Ali",
+     "status": "Exempt"
+    },
+    {
+     "pos": "OL",
+     "jersey": "64",
+     "name": "Robert Sweeney",
+     "status": "Exempt"
+    },
+    {
+     "pos": "OL",
+     "jersey": "69",
+     "name": "Brooks Kieschnick Jr.",
+     "status": "Exempt"
+    },
+    {
+     "pos": "OL",
+     "jersey": "70",
+     "name": "Kaden Scherer",
+     "status": "Exempt"
+    },
+    {
+     "pos": "OL",
+     "jersey": "72",
+     "name": "Nicolas Robertson",
+     "status": "Exempt"
+    },
+    {
+     "pos": "OL",
+     "jersey": "73",
+     "name": "Brandon Baker",
+     "status": "Questionable"
+    },
+    {
+     "pos": "OL",
+     "jersey": "74",
+     "name": "Trevor Goosby",
+     "status": "Out"
+    },
+    {
+     "pos": "OL",
+     "jersey": "77",
+     "name": "Andre Cojoe",
+     "status": "Questionable"
+    },
+    {
+     "pos": "EDG",
+     "jersey": "80",
+     "name": "Brinley Tita",
+     "status": "Exempt"
+    },
+    {
+     "pos": "TE",
+     "jersey": "81",
+     "name": "Nick Townsend",
+     "status": "Out"
+    },
+    {
+     "pos": "TE",
+     "jersey": "82",
+     "name": "Ridge Barker",
+     "status": "Exempt"
+    },
+    {
+     "pos": "WR",
+     "jersey": "86",
+     "name": "Hudson Powell",
+     "status": "Exempt"
+    },
+    {
+     "pos": "TE",
+     "jersey": "87",
+     "name": "Will Randle",
+     "status": "Exempt"
+    },
+    {
+     "pos": "WR",
+     "jersey": "89",
+     "name": "Ty Boatright",
+     "status": "Exempt"
+    },
+    {
+     "pos": "DL",
+     "jersey": "93",
+     "name": "Hero Kanu",
+     "status": "Out"
+    }
+   ]
   },
   "252": null,
   "145": null,
@@ -262,5 +564,5 @@
   }
  },
  "errors": [],
- "updated": "2026-12-03T01:00+00:00"
+ "updated": "2026-12-03T02:40+00:00"
 }
