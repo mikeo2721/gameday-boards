@@ -2,8 +2,8 @@
  "teams": {
   "61": {
    "source": "SEC",
-   "report_type": "Initial",
-   "published": "2026-12-02 19:10:00",
+   "report_type": "Update 1",
+   "published": "2026-12-03 19:10:00",
    "tz": "CT",
    "game_date": "2026-12-05",
    "game_time": "15:00:00",
@@ -100,8 +100,8 @@
   "87": null,
   "2390": {
    "source": "ACC",
-   "report_type": "Initial",
-   "published": "2026-12-02 20:00:00",
+   "report_type": "Update 1",
+   "published": "2026-12-03 20:00:00",
    "tz": "ET",
    "game_date": "2026-12-05",
    "game_time": "12:00:00",
@@ -168,8 +168,8 @@
   "194": null,
   "84": {
    "source": "Big Ten",
-   "report_type": "Initial",
-   "published": "2026-12-02 19:00:00",
+   "report_type": "Update 1",
+   "published": "2026-12-03 19:00:00",
    "tz": "CT",
    "game_date": "2026-12-05",
    "game_time": "19:00:00",
@@ -224,8 +224,8 @@
   "333": null,
   "251": {
    "source": "SEC",
-   "report_type": "Initial",
-   "published": "2026-12-02 19:10:00",
+   "report_type": "Update 1",
+   "published": "2026-12-03 19:10:00",
    "tz": "CT",
    "game_date": "2026-12-05",
    "game_time": "15:00:00",
@@ -546,5 +546,5 @@
   }
  },
  "errors": [],
- "updated": "2026-12-03T04:35+00:00"
+ "updated": "2026-12-04T01:14+00:00"
 }
