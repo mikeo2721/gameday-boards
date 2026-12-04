@@ -455,8 +455,8 @@
   "145": null,
   "2641": {
    "source": "Big 12",
-   "report_type": "Update 1",
-   "published": "2026-12-02 21:00:00",
+   "report_type": "Update 2",
+   "published": "2026-12-03 21:00:00",
    "tz": "CT",
    "game_date": "2026-12-04",
    "game_time": "19:00:00",
@@ -464,18 +464,6 @@
    "opponent": "Utah",
    "roster_size": 110,
    "players": [
-    {
-     "pos": "RB",
-     "jersey": "0",
-     "name": "Quinten Joyner",
-     "status": "Probable"
-    },
-    {
-     "pos": "S",
-     "jersey": "3",
-     "name": "Peyton Morgan",
-     "status": "Probable"
-    },
     {
      "pos": "WR",
      "jersey": "6",
@@ -496,12 +484,6 @@
     },
     {
      "pos": "S",
-     "jersey": "22",
-     "name": "Marcus Ramon-Edwards",
-     "status": "Probable"
-    },
-    {
-     "pos": "S",
      "jersey": "28",
      "name": "Braylan McDonald",
      "status": "Exempt"
@@ -510,13 +492,13 @@
      "pos": "OLB",
      "jersey": "32",
      "name": "LaDamion Guyton",
-     "status": "Questionable"
+     "status": "Probable"
     },
     {
      "pos": "LB",
      "jersey": "40",
      "name": "Wesley Smith",
-     "status": "Questionable"
+     "status": "Probable"
     },
     {
      "pos": "LB",
@@ -546,5 +528,5 @@
   }
  },
  "errors": [],
- "updated": "2026-12-04T01:14+00:00"
+ "updated": "2026-12-04T04:28+00:00"
 }
