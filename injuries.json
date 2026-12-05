@@ -138,8 +138,8 @@
   "194": null,
   "84": {
    "source": "Big Ten",
-   "report_type": "Update 2",
-   "published": "2026-12-04 19:00:00",
+   "report_type": "Game Day",
+   "published": "2026-12-05 17:00:00",
    "tz": "CT",
    "game_date": "2026-12-05",
    "game_time": "19:00:00",
@@ -151,13 +151,7 @@
      "pos": "DB",
      "jersey": "4",
      "name": "A.J. Harris",
-     "status": "Doubtful"
-    },
-    {
-     "pos": "DL",
-     "jersey": "18",
-     "name": "Kellan Wyatt",
-     "status": "Probable"
+     "status": "Out"
     },
     {
      "pos": "LS",
@@ -462,5 +456,5 @@
   }
  },
  "errors": [],
- "updated": "2026-12-05T20:27+00:00"
+ "updated": "2026-12-05T23:27+00:00"
 }
