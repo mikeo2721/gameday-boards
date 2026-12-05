@@ -2,8 +2,8 @@
  "teams": {
   "61": {
    "source": "SEC",
-   "report_type": "Update 2",
-   "published": "2026-12-04 19:10:00",
+   "report_type": "Game Day",
+   "published": "2026-12-05 13:30:00",
    "tz": "CT",
    "game_date": "2026-12-05",
    "game_time": "15:00:00",
@@ -11,18 +11,6 @@
    "opponent": "Texas",
    "roster_size": 128,
    "players": [
-    {
-     "pos": "RB",
-     "jersey": "3",
-     "name": "Nate Frazier",
-     "status": "Questionable"
-    },
-    {
-     "pos": "WR",
-     "jersey": "8",
-     "name": "Landon Roldan",
-     "status": "Questionable"
-    },
     {
      "pos": "ILB",
      "jersey": "13",
@@ -82,12 +70,6 @@
      "jersey": "51",
      "name": "Will Snellings",
      "status": "Available"
-    },
-    {
-     "pos": "OL",
-     "jersey": "74",
-     "name": "Drew Bobo",
-     "status": "Questionable"
     },
     {
      "pos": "K",
@@ -212,8 +194,8 @@
   "333": null,
   "251": {
    "source": "SEC",
-   "report_type": "Update 2",
-   "published": "2026-12-04 19:10:00",
+   "report_type": "Game Day",
+   "published": "2026-12-05 13:30:00",
    "tz": "CT",
    "game_date": "2026-12-05",
    "game_time": "15:00:00",
@@ -221,12 +203,6 @@
    "opponent": "Georgia",
    "roster_size": 111,
    "players": [
-    {
-     "pos": "EDG",
-     "jersey": "1",
-     "name": "Colin Simmons",
-     "status": "Questionable"
-    },
     {
      "pos": "RB",
      "jersey": "2",
@@ -238,12 +214,6 @@
      "jersey": "6",
      "name": "Kobe Black",
      "status": "Out"
-    },
-    {
-     "pos": "EDG",
-     "jersey": "19",
-     "name": "Zina Umeozulu",
-     "status": "Probable"
     },
     {
      "pos": "DB",
@@ -379,21 +349,9 @@
     },
     {
      "pos": "OL",
-     "jersey": "73",
-     "name": "Brandon Baker",
-     "status": "Questionable"
-    },
-    {
-     "pos": "OL",
      "jersey": "74",
      "name": "Trevor Goosby",
      "status": "Out"
-    },
-    {
-     "pos": "OL",
-     "jersey": "77",
-     "name": "Andre Cojoe",
-     "status": "Questionable"
     },
     {
      "pos": "EDG",
@@ -504,5 +462,5 @@
   }
  },
  "errors": [],
- "updated": "2026-12-05T15:27+00:00"
+ "updated": "2026-12-05T20:27+00:00"
 }
