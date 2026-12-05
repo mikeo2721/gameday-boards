@@ -100,8 +100,8 @@
   "87": null,
   "2390": {
    "source": "ACC",
-   "report_type": "Update 2",
-   "published": "2026-12-04 20:00:00",
+   "report_type": "Game Day",
+   "published": "2026-12-05 10:00:00",
    "tz": "ET",
    "game_date": "2026-12-05",
    "game_time": "12:00:00",
@@ -109,12 +109,6 @@
    "opponent": "Wake Forest",
    "roster_size": 115,
    "players": [
-    {
-     "pos": "WR",
-     "jersey": "1",
-     "name": "Malachi Toney",
-     "status": "Probable"
-    },
     {
      "pos": "WR",
      "jersey": "3",
@@ -126,12 +120,6 @@
      "jersey": "6",
      "name": "CharMar Brown",
      "status": "Out"
-    },
-    {
-     "pos": "TE",
-     "jersey": "9",
-     "name": "Elija Lofton",
-     "status": "Probable"
     },
     {
      "pos": "DB",
@@ -155,7 +143,7 @@
      "pos": "OL",
      "jersey": "79",
      "name": "Jackson Cantwell",
-     "status": "Questionable"
+     "status": "Out"
     },
     {
      "pos": "TE",
@@ -516,5 +504,5 @@
   }
  },
  "errors": [],
- "updated": "2026-12-05T01:28+00:00"
+ "updated": "2026-12-05T15:27+00:00"
 }
