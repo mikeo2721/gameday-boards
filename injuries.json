@@ -455,8 +455,8 @@
   "145": null,
   "2641": {
    "source": "Big 12",
-   "report_type": "Update 2",
-   "published": "2026-12-03 21:00:00",
+   "report_type": "Game Day",
+   "published": "2026-12-04 17:30:00",
    "tz": "CT",
    "game_date": "2026-12-04",
    "game_time": "19:00:00",
@@ -489,18 +489,6 @@
      "status": "Exempt"
     },
     {
-     "pos": "OLB",
-     "jersey": "32",
-     "name": "LaDamion Guyton",
-     "status": "Probable"
-    },
-    {
-     "pos": "LB",
-     "jersey": "40",
-     "name": "Wesley Smith",
-     "status": "Probable"
-    },
-    {
      "pos": "LB",
      "jersey": "43",
      "name": "Chris Lemons",
@@ -528,5 +516,5 @@
   }
  },
  "errors": [],
- "updated": "2026-12-04T04:28+00:00"
+ "updated": "2026-12-05T00:44+00:00"
 }
